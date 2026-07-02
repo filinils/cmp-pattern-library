@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this pattern library, please cite it as below."
+title: "CMP Pattern Library: a curated vocabulary of human-AI collaboration axes"
+authors:
+  - family-names: Nilsson
+    given-names: Filip
+version: v1
+date-released: 2026-07-02
+url: "https://github.com/filinils/cmp-pattern-library"
+license: CC-BY-4.0
+keywords:
+  - human-AI collaboration
+  - cognitive model protocol
+  - collaboration preferences
+  - pattern library

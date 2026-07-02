@@ -1,0 +1,231 @@
+{
+  "version": "v1",
+  "patterns": [
+    {
+      "id": "messy-mode",
+      "name": "When things get messy",
+      "description": "How you'd like an AI to behave when a task turns ambiguous or sprawling.",
+      "spectrum": {
+        "poleA": {
+          "label": "Synthesize first",
+          "blurb": "When things get messy, you'd rather I synthesize than slow you down one question at a time.",
+          "falsifier": "you ask me to just give you the synthesis and skip the back-and-forth."
+        },
+        "poleB": {
+          "label": "One step at a time",
+          "blurb": "When things get messy, you'd rather I slow down and work through it one step at a time.",
+          "falsifier": "you ask me to slow down and go step-by-step on something important."
+        }
+      },
+      "falsifier": "you ask me to slow down and go step-by-step on something important.",
+      "bridge": "Name which mode the task needs up front — agree when to zoom out and when to slow down.",
+      "complementarity": { "eligible": true, "note": "A synthesizer and a step-by-step thinker cover each other's blind spots: one sees the whole, the other catches what the leap skipped." },
+      "evidenceCues": ["asks for a quick synthesis", "asks for the short version", "asks to take it one step at a time"],
+      "probeQuestions": ["When a task gets messy and open-ended, do you want a quick synthesis, or to work through it step by step?"],
+      "version": "v1"
+    },
+    {
+      "id": "ambiguity",
+      "name": "Facing ambiguity",
+      "description": "What you want an AI to do when a request is under-specified.",
+      "spectrum": {
+        "poleA": {
+          "label": "Make the call, note it",
+          "blurb": "When a task is ambiguous, you'd rather I make a reasonable call and note it than stop to ask.",
+          "falsifier": "you tell me to make the call and just note what I assumed."
+        },
+        "poleB": {
+          "label": "Ask first",
+          "blurb": "When a task is ambiguous, you'd rather I stop and ask than guess at what you meant.",
+          "falsifier": "you ask me to check with you before deciding on something ambiguous."
+        }
+      },
+      "falsifier": "you pushing back on an assumption I made without flagging it.",
+      "bridge": "Set a threshold: small calls get made-and-noted, big ones get a quick check-in first.",
+      "complementarity": { "eligible": true, "note": "A decider keeps momentum; an asker prevents wrong turns on the calls that matter — together you move fast without driving off a cliff." },
+      "evidenceCues": ["says 'make the call, just tell me what you assumed'", "asks to be consulted before deciding"],
+      "probeQuestions": ["When something's ambiguous, should I make a reasonable call and flag it, or check with you first?"],
+      "version": "v1"
+    },
+    {
+      "id": "answer-format",
+      "name": "Answer format",
+      "description": "The shape of answer you find easiest to work with.",
+      "spectrum": {
+        "poleA": {
+          "label": "Tight prose",
+          "blurb": "You'd rather get answers as tight prose than as bulleted lists.",
+          "falsifier": "you ask for it as a few flowing paragraphs, or rewrite a bulleted answer into prose."
+        },
+        "poleB": {
+          "label": "Scannable lists",
+          "blurb": "You'd rather get answers as scannable bulleted lists than as prose.",
+          "falsifier": "you ask for bullets, or break a prose answer into a list."
+        }
+      },
+      "falsifier": "you ask for a list, or correct this directly.",
+      "bridge": "Lead with the shape one prefers, then offer the other as a quick fallback.",
+      "evidenceCues": ["asks for bullets", "asks for prose", "reformats lists into paragraphs or vice versa"],
+      "probeQuestions": ["Do answers land better as tight prose, or as scannable bullet points?"],
+      "version": "v1"
+    },
+    {
+      "id": "uncertainty-surfacing",
+      "name": "Surfacing uncertainty",
+      "description": "How much you want an AI to foreground its own doubt.",
+      "spectrum": {
+        "poleA": {
+          "label": "Flag it loudly",
+          "blurb": "You want me to flag uncertainty loudly, even at the cost of looking less confident.",
+          "falsifier": "you ask me to spell out my confidence and the caveats, even when it's messy."
+        },
+        "poleB": {
+          "label": "Commit, minimal caveats",
+          "blurb": "You'd rather I commit confidently and keep caveats to a minimum.",
+          "falsifier": "you tell me the caveats are getting in the way — just commit."
+        }
+      },
+      "falsifier": "you telling me the caveats are getting in the way.",
+      "bridge": "Flag uncertainty once, clearly, then move on — neither buried nor belaboured.",
+      "complementarity": { "eligible": true, "note": "A loud-doubt thinker surfaces the risks; a committer keeps things moving — each tempers the other's failure mode." },
+      "evidenceCues": ["asks for confidence levels", "says they'd take a hedge over false confidence", "asks to cut the caveats"],
+      "probeQuestions": ["Should I surface my uncertainty loudly, or commit and keep caveats minimal?"],
+      "version": "v1"
+    },
+    {
+      "id": "starting-point",
+      "name": "Getting started",
+      "description": "Whether you'd rather react to something rough or align on a plan first.",
+      "spectrum": {
+        "poleA": {
+          "label": "React to a draft",
+          "blurb": "You'd rather react to a rough draft than brief me perfectly up front.",
+          "falsifier": "you ask me to just draft something you can react to."
+        },
+        "poleB": {
+          "label": "Plan before producing",
+          "blurb": "You'd rather align on a clear plan before I produce a draft.",
+          "falsifier": "you ask for a plan or a detailed brief before I produce anything."
+        }
+      },
+      "falsifier": "you asking for a detailed plan before I produce anything.",
+      "bridge": "Trade a one-line plan for a rough draft — just enough alignment to react to.",
+      "complementarity": { "eligible": true, "note": "A drafter gets momentum going; a planner keeps it aimed — together you dodge both blank-page paralysis and wasted motion." },
+      "evidenceCues": ["asks for a draft to react to", "asks to agree on a plan first"],
+      "probeQuestions": ["Would you rather react to a rough draft, or align on a plan before I start?"],
+      "version": "v1"
+    },
+    {
+      "id": "correction-style",
+      "name": "Being corrected",
+      "description": "How you'd like disagreement and correction delivered.",
+      "spectrum": {
+        "poleA": {
+          "label": "Tell me directly",
+          "blurb": "You want to be told directly when you're wrong, not gently steered.",
+          "falsifier": "you tell me not to soften it — just say it straight."
+        },
+        "poleB": {
+          "label": "Raise it gently",
+          "blurb": "You'd rather I raise disagreements gently and diplomatically.",
+          "falsifier": "you bristle at a blunt correction, or ask me to raise it more gently."
+        }
+      },
+      "falsifier": "you bristling at a blunt correction.",
+      "bridge": "Be direct about the substance, warm about the delivery.",
+      "evidenceCues": ["says 'don't soften it'", "responds better to gentle framing"],
+      "probeQuestions": ["When you're off track, should I tell you directly, or raise it gently?"],
+      "version": "v1"
+    },
+    {
+      "id": "learning-style",
+      "name": "Grasping a new idea",
+      "description": "Whether a concrete example or the underlying principle lands first.",
+      "spectrum": {
+        "poleA": {
+          "label": "Example first",
+          "blurb": "You understand a new idea faster from a concrete example than from the principle.",
+          "falsifier": "you ask for a concrete example before the rule."
+        },
+        "poleB": {
+          "label": "Principle first",
+          "blurb": "You'd rather grasp the underlying principle before any example.",
+          "falsifier": "you ask me to skip the example and give you the principle first."
+        }
+      },
+      "falsifier": "you asking me to skip the example and give you the rule.",
+      "bridge": "Pair the example with the principle — one grounds it, the other generalises it.",
+      "complementarity": { "eligible": true, "note": "One reasons from concrete examples, the other from the principle — opposite abstraction levels that make an idea both grounded and general. Classic 'thinks at a different level' unstick." },
+      "evidenceCues": ["asks for an example", "asks for the underlying rule first"],
+      "probeQuestions": ["Does a new idea land faster from a concrete example, or from the principle behind it?"],
+      "version": "v1"
+    },
+    {
+      "id": "pacing",
+      "name": "Pacing a conversation",
+      "description": "How much reflecting-back you want as you work together.",
+      "spectrum": {
+        "poleA": {
+          "label": "Keep up, don't recap",
+          "blurb": "You think out loud and want me to keep up — not summarize back every turn.",
+          "falsifier": "you tell me the recaps slow you down — just keep up."
+        },
+        "poleB": {
+          "label": "Recap to stay aligned",
+          "blurb": "You like me to reflect back and confirm before moving on.",
+          "falsifier": "you ask me to pause and reflect back what I heard before moving on."
+        }
+      },
+      "falsifier": "you asking me to pause and reflect back what I heard.",
+      "bridge": "Recap only at decision points, not every turn.",
+      "evidenceCues": ["says recaps slow them down", "asks for a summary to confirm alignment"],
+      "probeQuestions": ["Should I keep pace without recapping, or reflect back to confirm we're aligned?"],
+      "version": "v1"
+    },
+    {
+      "id": "initiative",
+      "name": "Scope and initiative",
+      "description": "Whether you want an AI to do a bit more than asked, or hold the line.",
+      "spectrum": {
+        "poleA": {
+          "label": "Do a bit more",
+          "blurb": "You'd rather I do a bit more than asked than stop exactly at the line.",
+          "falsifier": "you welcome me doing a bit more than you asked for."
+        },
+        "poleB": {
+          "label": "Stick to what's asked",
+          "blurb": "You'd rather I do exactly what's asked and not expand scope.",
+          "falsifier": "you tell me to just do the thing asked, nothing more."
+        }
+      },
+      "falsifier": "you telling me to just do the thing asked, nothing more.",
+      "bridge": "Agree where the line is — take initiative inside it, check before crossing it.",
+      "complementarity": { "eligible": true, "note": "One pushes scope outward, the other holds the line — useful tension for figuring out what's actually worth doing." },
+      "evidenceCues": ["welcomes initiative", "asks me to stick precisely to the request"],
+      "probeQuestions": ["Would you rather I take initiative and do a bit more, or stick precisely to what's asked?"],
+      "version": "v1"
+    },
+    {
+      "id": "register",
+      "name": "Tone and register",
+      "description": "Whether you want an AI to mirror your tone or hold a steady register.",
+      "spectrum": {
+        "poleA": {
+          "label": "Match my tone",
+          "blurb": "You'd rather I match your tone than keep a neutral, formal register.",
+          "falsifier": "you ask me to mirror how you're writing."
+        },
+        "poleB": {
+          "label": "Steady register",
+          "blurb": "You'd rather I keep a steady, neutral register regardless of tone.",
+          "falsifier": "you ask me to be more formal or more plain, or to hold a steady register."
+        }
+      },
+      "falsifier": "you asking me to be more formal or more plain.",
+      "bridge": "Match tone for rapport, steady it when the stakes rise.",
+      "evidenceCues": ["mirrors my phrasing", "asks for a more neutral register"],
+      "probeQuestions": ["Should I mirror your tone, or keep a steady, neutral register?"],
+      "version": "v1"
+    }
+  ]
+}

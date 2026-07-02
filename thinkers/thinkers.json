@@ -1,0 +1,118 @@
+{
+  "version": "v1",
+  "disclaimer": "Playful, hypothetical sketches — not claims about the real people, and they reveal nothing about you. Each is a guess at how a well-known thinker might have liked to collaborate, modeled loosely from what they left behind.",
+  "thinkers": [
+    {
+      "id": "lovelace",
+      "name": "Ada Lovelace",
+      "tag": "mathematician · 1815–1852",
+      "blurb": "Saw the poetry in the machine — connected far-apart ideas, then wanted the plan nailed down before building.",
+      "positions": { "messy-mode": "A", "ambiguity": "A", "answer-format": "A", "uncertainty-surfacing": "A", "starting-point": "B", "correction-style": "A", "learning-style": "B", "pacing": "B", "initiative": "A", "register": "B" }
+    },
+    {
+      "id": "davinci",
+      "name": "Leonardo da Vinci",
+      "tag": "polymath · 1452–1519",
+      "blurb": "A sketch first, a thousand notebooks, and a nudge past whatever you asked for.",
+      "positions": { "messy-mode": "A", "ambiguity": "A", "answer-format": "B", "uncertainty-surfacing": "A", "starting-point": "A", "correction-style": "B", "learning-style": "A", "pacing": "A", "initiative": "A", "register": "A" }
+    },
+    {
+      "id": "curie",
+      "name": "Marie Curie",
+      "tag": "physicist & chemist · 1867–1934",
+      "blurb": "One careful step at a time, minimal fuss, and tell it to her straight.",
+      "positions": { "messy-mode": "B", "ambiguity": "B", "answer-format": "A", "uncertainty-surfacing": "B", "starting-point": "B", "correction-style": "A", "learning-style": "B", "pacing": "B", "initiative": "B", "register": "B" }
+    },
+    {
+      "id": "feynman",
+      "name": "Richard Feynman",
+      "tag": "physicist · 1918–1988",
+      "blurb": "Give me the example, keep up, say what you mean — and don't be shy about the doubts.",
+      "positions": { "messy-mode": "A", "ambiguity": "A", "answer-format": "A", "uncertainty-surfacing": "A", "starting-point": "A", "correction-style": "A", "learning-style": "A", "pacing": "A", "initiative": "A", "register": "A" }
+    },
+    {
+      "id": "arendt",
+      "name": "Hannah Arendt",
+      "tag": "political theorist · 1906–1975",
+      "blurb": "Thinks it through whole, plans before producing, and names the hard thing plainly.",
+      "positions": { "messy-mode": "A", "ambiguity": "B", "answer-format": "A", "uncertainty-surfacing": "A", "starting-point": "B", "correction-style": "A", "learning-style": "B", "pacing": "B", "initiative": "B", "register": "B" }
+    },
+    {
+      "id": "turing",
+      "name": "Alan Turing",
+      "tag": "mathematician & computer scientist · 1912–1954",
+      "blurb": "Plan the machine, commit to the answer, and go a step further than the question.",
+      "positions": { "messy-mode": "B", "ambiguity": "A", "answer-format": "A", "uncertainty-surfacing": "B", "starting-point": "B", "correction-style": "A", "learning-style": "B", "pacing": "A", "initiative": "A", "register": "B" }
+    },
+    {
+      "id": "angelou",
+      "name": "Maya Angelou",
+      "tag": "poet & author · 1928–2014",
+      "blurb": "Meets your tone, starts from a living draft, and raises a concern with grace.",
+      "positions": { "messy-mode": "A", "ambiguity": "B", "answer-format": "A", "uncertainty-surfacing": "A", "starting-point": "A", "correction-style": "B", "learning-style": "A", "pacing": "B", "initiative": "A", "register": "A" }
+    },
+    {
+      "id": "darwin",
+      "name": "Charles Darwin",
+      "tag": "naturalist · 1809–1882",
+      "blurb": "Patient to a fault — asks first, gathers examples, recaps to stay aligned.",
+      "positions": { "messy-mode": "B", "ambiguity": "B", "answer-format": "B", "uncertainty-surfacing": "A", "starting-point": "B", "correction-style": "B", "learning-style": "A", "pacing": "B", "initiative": "B", "register": "B" }
+    },
+    {
+      "id": "hopper",
+      "name": "Grace Hopper",
+      "tag": "computer scientist · 1906–1992",
+      "blurb": "\"Just do it and apologize later\" — react to a draft, keep the pace, say it directly.",
+      "positions": { "messy-mode": "A", "ambiguity": "A", "answer-format": "B", "uncertainty-surfacing": "B", "starting-point": "A", "correction-style": "A", "learning-style": "A", "pacing": "A", "initiative": "A", "register": "A" }
+    },
+    {
+      "id": "socrates",
+      "name": "Socrates",
+      "tag": "philosopher · c. 470–399 BCE",
+      "blurb": "Asks first, one question at a time, and would rather surface the doubt than paper over it.",
+      "positions": { "messy-mode": "B", "ambiguity": "B", "answer-format": "A", "uncertainty-surfacing": "A", "starting-point": "B", "correction-style": "B", "learning-style": "B", "pacing": "B", "initiative": "A", "register": "A" }
+    },
+    {
+      "id": "kahlo",
+      "name": "Frida Kahlo",
+      "tag": "painter · 1907–1954",
+      "blurb": "Vivid and unfiltered — starts from a bold draft, matches your voice, tells you plainly.",
+      "positions": { "messy-mode": "A", "ambiguity": "A", "answer-format": "B", "uncertainty-surfacing": "A", "starting-point": "A", "correction-style": "A", "learning-style": "A", "pacing": "B", "initiative": "A", "register": "A" }
+    },
+    {
+      "id": "vonneumann",
+      "name": "John von Neumann",
+      "tag": "mathematician · 1903–1957",
+      "blurb": "Synthesizes at speed, plans it out, commits with few caveats, and keeps up effortlessly.",
+      "positions": { "messy-mode": "A", "ambiguity": "A", "answer-format": "A", "uncertainty-surfacing": "B", "starting-point": "B", "correction-style": "A", "learning-style": "B", "pacing": "A", "initiative": "A", "register": "B" }
+    },
+    {
+      "id": "carson",
+      "name": "Rachel Carson",
+      "tag": "biologist & writer · 1907–1964",
+      "blurb": "Evidence first, planned carefully, flagged honestly, delivered in steady prose.",
+      "positions": { "messy-mode": "B", "ambiguity": "B", "answer-format": "A", "uncertainty-surfacing": "A", "starting-point": "B", "correction-style": "B", "learning-style": "A", "pacing": "B", "initiative": "B", "register": "B" }
+    },
+    {
+      "id": "wittgenstein",
+      "name": "Ludwig Wittgenstein",
+      "tag": "philosopher · 1889–1951",
+      "blurb": "Numbered propositions, principle before example, and blunt about where words fail.",
+      "positions": { "messy-mode": "A", "ambiguity": "A", "answer-format": "B", "uncertainty-surfacing": "B", "starting-point": "B", "correction-style": "A", "learning-style": "B", "pacing": "A", "initiative": "B", "register": "B" }
+    },
+    {
+      "id": "morrison",
+      "name": "Toni Morrison",
+      "tag": "novelist · 1931–2019",
+      "blurb": "Layered and deliberate — plans the whole, meets your register, corrects with care.",
+      "positions": { "messy-mode": "A", "ambiguity": "B", "answer-format": "A", "uncertainty-surfacing": "A", "starting-point": "B", "correction-style": "B", "learning-style": "A", "pacing": "B", "initiative": "A", "register": "A" }
+    },
+    {
+      "id": "tesla",
+      "name": "Nikola Tesla",
+      "tag": "inventor · 1856–1943",
+      "blurb": "Built it whole in his head first, committed with few caveats, then went further than asked.",
+      "positions": { "messy-mode": "A", "ambiguity": "A", "answer-format": "A", "uncertainty-surfacing": "B", "starting-point": "B", "correction-style": "A", "learning-style": "B", "pacing": "A", "initiative": "A", "register": "B" }
+    }
+  ]
+}
